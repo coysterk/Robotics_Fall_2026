@@ -53,6 +53,12 @@ Tasks arrive via a Poisson process (seeded). Each task has a pickup
 cell, a dropoff cell, a priority level (1-3), and requires 2 timesteps
 of dwell at pickup and dropoff.
 
+**Implementation status (updated Nov 21):** the exit test runs with a fixed
+task set (all arriveTick = 0) and single-marker deliveries — no Poisson
+arrivals, no pickup/dropoff pairing, no dwell. Poisson arrivals and the
+pickup→dropoff model with 2-tick dwell activate at E1; pairing vs.
+doc-amendment decision pending (raised to Coy Nov 21).
+
 ## Interface Contract Summary
 
 - Inputs per tick: list of idle robots (id, cell, workload), list of
