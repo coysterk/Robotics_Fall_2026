@@ -9,12 +9,14 @@ public struct RobotSnapshot
     public string id;
     public Vector3 position;
     public bool busy;
+    public float workload;      // 11/28: Robert added the field the bid formula reads
 }
 
 public struct TaskSnapshot
 {
     public string id;
     public Vector3 position;
+    public int priority;        // 11/28: added the field the bid formula reads. 1 = highest, 3 = lowest (canonical, per design doc)
 }
 
 public struct TaskDecision
@@ -23,6 +25,7 @@ public struct TaskDecision
     public int stateId;
     public int action;
     public bool hasLearning;
+    public float bid;           // 11/28: Robert added winning bid value, for the task_assigned log detail
 }
 
 public interface ITaskAllocator
@@ -291,4 +294,40 @@ public sealed class QLearningAllocator : ITaskAllocator
         }
         return best;
     }
+}
+// 11/28: TaskAllocators.cs and FleetCoordinator.csLowest-bid-wins pricing rule. The centralized arbitration (one robot at a time,
+// claimed tasks removed before the next Select) lives in FleetCoordinator.AssignFreeRobots;
+// this class is only the pricing. Bid = travel cost + workload penalty - priority discount.
+// docs/auction_allocator_design.md: W = 3, P = 2, priority 1 = highest.
+public sealed class AuctionAllocator : ITaskAllocator
+{
+    public string Name { get { return "auction"; } }
+
+    public TaskDecision Select(RobotSnapshot robot, List<TaskSnapshot> waiting, List<RobotSnapshot> fleet)
+    {
+        int best = 0;
+        float bestBid = Bid(robot, waiting[0]);
+        for (int i = 1; i < waiting.Count; i++)
+        {
+            float bid = Bid(robot, waiting[i]);
+            if (bid < bestBid)   // strict < keeps first-seen on ties; deterministic given list order
+            {
+                bestBid = bid;
+                best = i;
+            }
+        }
+
+        return new TaskDecision { waitingIndex = best, stateId = -1, action = -1, hasLearning = false, bid = bestBid };
+    }
+
+    static float Bid(RobotSnapshot robot, TaskSnapshot task)
+    {
+        return AllocationMath.FlatDistance(robot.position, task.position)
+             + 3f * robot.workload
+             - 2f * (4 - task.priority);
+    }
+
+    public void Observe(int stateId, int action, float reward, int nextStateId, int nextValidActions) { }
+
+    public void Save() { }
 }
