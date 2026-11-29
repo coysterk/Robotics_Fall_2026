@@ -4,6 +4,7 @@ using System.IO;
 using System.Text;
 using Pathfinding;
 using UnityEngine;
+using Path = System.IO.Path;    // 11/28: resolves Path ambiguity between System.IO and Pathfinding
 
 // Anthony's allocation layer. Drop this on an empty object in Demo and press Play.
 // It drives the existing AIPath agent (and optional clones) and writes the metrics CSV.
