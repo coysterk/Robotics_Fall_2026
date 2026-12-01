@@ -1,13 +1,15 @@
 using UnityEngine;
 
-// A pickup or drop-off marker the fleet can be assigned to.
-// Drop this on an empty object in the scene, or let FleetCoordinator generate markers.
+// Single-marker delivery. Not a pickup → dropoff pair.
+// Priority 1 = highest, 3 = lowest. Default 3 keeps existing markers valid:
+// the discount is the same on every task, so assignment order does not change.
 public class DeliveryTask : MonoBehaviour
 {
     [HideInInspector] public string taskId;
     [HideInInspector] public int arriveTick;
     [HideInInspector] public bool assigned;
     [HideInInspector] public bool completed;
+    public int priority = 3;
 
     void OnDrawGizmos()
     {
