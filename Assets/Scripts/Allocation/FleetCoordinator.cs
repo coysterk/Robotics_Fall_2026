@@ -4,13 +4,11 @@ using System.IO;
 using System.Text;
 using Pathfinding;
 using UnityEngine;
-using Path = System.IO.Path;    // 11/28: resolves Path ambiguity between System.IO and Pathfinding
 
 // Anthony's allocation layer. Drop this on an empty object in Demo and press Play.
 // It drives the existing AIPath agent (and optional clones) and writes the metrics CSV.
 // SampleAgent is left on the robot but disabled while this coordinator is running,
 // so the two scripts do not fight over the destination.
-// 11/28: Robert's edits
 [DefaultExecutionOrder(-50)]
 public class FleetCoordinator : MonoBehaviour
 {
@@ -19,7 +17,7 @@ public class FleetCoordinator : MonoBehaviour
         Nearest,
         Random,
         QLearning,
-        Auction    // 11/28: Without an Auction entry, you cannot select the mode in the inspector
+        Auction
     }
 
     [Header("Run")]
@@ -68,6 +66,7 @@ public class FleetCoordinator : MonoBehaviour
         public int conflictsDuringTask;
         public int cellX = int.MinValue;
         public int cellY = int.MinValue;
+        public float workload;
     }
 
     void Start()
@@ -277,7 +276,6 @@ public class FleetCoordinator : MonoBehaviour
             }
 
             robot.task = null;
-            workloadOf[robot.id] = 0;    // 11/28: task completed, so the robot's open-task count returns to zero; keeps the workload penalty accurate across the episode
             robot.conflictsDuringTask = 0;
             robot.hasLearning = false;
             robot.ai.isStopped = true;
@@ -303,7 +301,12 @@ public class FleetCoordinator : MonoBehaviour
             List<TaskSnapshot> snapshots = new List<TaskSnapshot>(waiting.Count);
             for (int t = 0; t < waiting.Count; t++)
             {
-                snapshots.Add(new TaskSnapshot { id = waiting[t].taskId, position = waiting[t].transform.position, priority = 3 });    // 11/28: added priority
+                snapshots.Add(new TaskSnapshot
+                {
+                    id = waiting[t].taskId,
+                    position = waiting[t].transform.position,
+                    priority = waiting[t].priority
+                });
             }
 
             TaskDecision decision = allocator.Select(Snapshot(robot, false), snapshots, fleet);
@@ -313,7 +316,6 @@ public class FleetCoordinator : MonoBehaviour
             waiting.RemoveAt(decision.waitingIndex);
             chosen.assigned = true;
             robot.task = chosen;
-            workloadOf[robot.id] = (workloadOf.TryGetValue(robot.id, out int w) ? w : 0) + 1;    // 11/28: per-robot open-task count; feeds the +3*workload penalty in the auction bid (design doc default W=3)
             robot.assignTick = tick;
             robot.stateId = decision.stateId;
             robot.action = decision.action;
@@ -324,8 +326,13 @@ public class FleetCoordinator : MonoBehaviour
             robot.ai.isStopped = false;
             robot.ai.destination = chosen.transform.position;
             robot.ai.SearchPath();
-            logger.Log(tick, robot.id, chosen.taskId, "task_assigned", Cell(robot.transform.position.x), Cell(robot.transform.position.z),
-                allocator.Name + (allocator.Name == "auction" ? " bid " + decision.bid.ToString("F2", CultureInfo.InvariantCulture) : ""));    // 11/28: ensures that only auction assignments log a bid, regardless of its value 
+            robot.workload += AllocationMath.FlatDistance(robot.transform.position, chosen.transform.position);
+            string detail = allocator.Name;
+            if (allocator.Name == "auction")
+            {
+                detail = "bid=" + decision.bid.ToString("0.###", CultureInfo.InvariantCulture);
+            }
+            logger.Log(tick, robot.id, chosen.taskId, "task_assigned", Cell(robot.transform.position.x), Cell(robot.transform.position.z), detail);
         }
     }
 
@@ -393,7 +400,6 @@ public class FleetCoordinator : MonoBehaviour
 
     int latencyAccumulator;
     int lastCompleteTick;
-    readonly Dictionary<string, int> workloadOf = new Dictionary<string, int>();   // 11/28: per-robot open-task count for the auction bid
 
     void LogTask(DeliveryTask task, string robotId, string eventType, string detail)
     {
@@ -403,12 +409,12 @@ public class FleetCoordinator : MonoBehaviour
     ITaskAllocator CreateAllocator()
     {
         if (mode == AllocatorMode.Random) return new RandomTaskAllocator(seed);
+        if (mode == AllocatorMode.Auction) return new AuctionAllocator();
         if (mode == AllocatorMode.QLearning)
         {
             string tablePath = Path.GetFullPath(Path.Combine(Application.dataPath, "../MetricsLogs/qlearning_qtable.csv"));
             return new QLearningAllocator(seed, tablePath, evaluateOnly);
         }
-        if (mode == AllocatorMode.Auction) return new AuctionAllocator();   // 11/28: added
         return new NearestRobotAllocator();
     }
 
@@ -438,7 +444,9 @@ public class FleetCoordinator : MonoBehaviour
             var marker = new GameObject("task_" + i);
             marker.transform.SetParent(folder.transform, false);
             marker.transform.position = point;
-            tasks.Add(marker.AddComponent<DeliveryTask>());
+            DeliveryTask created = marker.AddComponent<DeliveryTask>();
+            created.priority = 3;
+            tasks.Add(created);
         }
     }
 
@@ -455,19 +463,24 @@ public class FleetCoordinator : MonoBehaviour
         for (int i = 0; i < tasks.Count; i++)
         {
             if (tasks[i].completed || tasks[i].assigned) continue;
-            waiting.Add(new TaskSnapshot { id = tasks[i].taskId, position = tasks[i].transform.position, priority = 3 });    // 11/28: added priority
+            waiting.Add(new TaskSnapshot
+            {
+                id = tasks[i].taskId,
+                position = tasks[i].transform.position,
+                priority = tasks[i].priority
+            });
         }
         return waiting;
     }
 
     RobotSnapshot Snapshot(RobotRuntime robot, bool busy)
     {
-        return new RobotSnapshot 
-        { 
-            id = robot.id, 
-            position = robot.transform.position, 
+        return new RobotSnapshot
+        {
+            id = robot.id,
+            position = robot.transform.position,
             busy = busy,
-            workload = workloadOf.TryGetValue(robot.id, out int w) ? w : 0    // 11/28: returns 0 for any robot with no dictionary entry
+            workload = robot.workload
         };
     }
 

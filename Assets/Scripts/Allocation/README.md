@@ -7,7 +7,7 @@ The Demo scene already has one `AIPath` robot (`SampleAgent`), moving obstacles,
 | Path | Role |
 | --- | --- |
 | `Allocation/FleetCoordinator.cs` | Tick loop, fleet clone, task assignment, summary row |
-| `Allocation/TaskAllocators.cs` | `nearest`, `random`, and tabular Q-learning |
+| `Allocation/TaskAllocators.cs` | `nearest`, `random`, `auction`, and tabular Q-learning |
 | `Allocation/DeliveryTask.cs` | Optional task marker |
 | `Metrics/MetricsCsvProcessor.cs` | Validate and clean one CSV per run |
 | `Metrics/SampleMetricsLogGenerator.cs` | 42-row format sample, no simulator |
@@ -42,7 +42,16 @@ Inspector field `mode`:
 
 - **Nearest** — a free robot takes the closest waiting task. E1 baseline.
 - **Random** — a free robot takes a uniform waiting task. Seeded by `seed`. E1 baseline.
+- **Auction** — a free robot takes the waiting task with the lowest bid. E1 central allocator.
 - **QLearning** — tabular Q-learning. E4 policy.
+
+Auction bid, lowest wins:
+
+`distance + workload - (4 - priority) * 2`
+
+Priority is clamped to 1..3. Priority 1 is highest and discounts by 6. Priority 3 is lowest and discounts by 2. `DeliveryTask.priority` defaults to 3, and the generator writes 3 on every marker it creates. The discount is then the same on every task, so the auction picks the same task nearest would. The 0.2 / 0.5 / 0.3 priority mix stays off until E1. Tasks are one marker each, not a pickup then a dropoff.
+
+`workload` is the sum of flat distances already assigned to that robot. It is the same for every task that robot bids on, so it does not change which task it wins while priorities are uniform. An auction assignment logs `task_assigned` with `detail` set to `bid=<winning bid>`.
 
 State, 27 values: distance bin to the nearest task (under 8, under 20, else), queue-depth bin (1, 2–3, 4+), robots within 4 m of that task (0, 1, 2+).
 
@@ -56,6 +65,5 @@ Learning rate 0.15, discount 0.9, epsilon starts at 0.30 and decays to 0.05. The
 
 ## What this does not own
 
-- Auction assignment is not in the repo. `ITaskAllocator` is the slot for it. Do not log auction rows from this baseline.
 - Cooperative A*, the reservation table, and D* Lite are not in this repo. Replan events here only mean the A* agent was told to search again after a robot overlap.
 - `MoveBackAndForth8Directions`, the camera path, and `SampleAgent` were left as they are.
