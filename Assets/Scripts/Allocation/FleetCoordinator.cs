@@ -369,8 +369,8 @@ public class FleetCoordinator : MonoBehaviour
         float idleFraction = idle / (float)slots;
         float meanLatency = completed == 0 ? 0f : latencyAccumulator / (float)completed;
 
-        string pathOut = Path.GetFullPath(Path.Combine(Application.dataPath, "../MetricsLogs/run_summary.csv"));
-        Directory.CreateDirectory(Path.GetDirectoryName(pathOut));
+        string pathOut = System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath, "../MetricsLogs/run_summary.csv"));
+        Directory.CreateDirectory(System.IO.Path.GetDirectoryName(pathOut));
         bool writeHeader = !File.Exists(pathOut);
         using (var writer = new StreamWriter(pathOut, true, new UTF8Encoding(false)))
         {
@@ -412,7 +412,7 @@ public class FleetCoordinator : MonoBehaviour
         if (mode == AllocatorMode.Auction) return new AuctionAllocator();
         if (mode == AllocatorMode.QLearning)
         {
-            string tablePath = Path.GetFullPath(Path.Combine(Application.dataPath, "../MetricsLogs/qlearning_qtable.csv"));
+            string tablePath = System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath, "../MetricsLogs/qlearning_qtable.csv"));
             return new QLearningAllocator(seed, tablePath, evaluateOnly);
         }
         return new NearestRobotAllocator();
@@ -506,7 +506,7 @@ public class FleetCoordinator : MonoBehaviour
 
     string NextRunId(string allocatorName, int runSeed)
     {
-        string summaryPath = Path.GetFullPath(Path.Combine(Application.dataPath, "../MetricsLogs/run_summary.csv"));
+        string summaryPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath, "../MetricsLogs/run_summary.csv"));
         int trial = 0;
         string prefix = allocatorName + "_seed" + runSeed.ToString(CultureInfo.InvariantCulture) + "_t";
         if (File.Exists(summaryPath))
