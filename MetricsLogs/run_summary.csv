@@ -24,3 +24,5 @@ qlearning_seed72_t0,72,qlearning,astar_aipath,6,36,36,128,53,0.208,1180.484,2,0
 qlearning_seed72_t1,72,qlearning,astar_aipath,6,36,36,132,54.361,0.212,1207.605,2,0
 qlearning_seed72_t2,72,qlearning,astar_aipath,7,32,32,143,48.25,0.335,1298.113,22,0
 qlearning_seed72_t3,72,qlearning,astar_aipath,7,22,32,59,34.864,0,908.806,1,1
+auction_seed88_t0,88,auction,astar_aipath,7,39,40,131,47.59,0.275,1449.286,2,1
+nearest_seed88_t0,88,nearest,astar_aipath,7,40,40,139,48.775,0.29,1342.379,4,0

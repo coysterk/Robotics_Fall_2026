@@ -1,0 +1,822 @@
+tick,robot_id,task_id,event_type,cell_x,cell_y,run_id,seed,allocator,planner,fleet_size,detail
+0,,t0,task_arrived,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t1,task_arrived,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t10,task_arrived,55,0,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t11,task_arrived,-1,0,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t12,task_arrived,57,51,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t13,task_arrived,31,71,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t14,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t15,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t16,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t17,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t18,task_arrived,-1,58,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t19,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t2,task_arrived,74,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t20,task_arrived,6,58,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t21,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t22,task_arrived,14,17,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t23,task_arrived,34,73,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t24,task_arrived,0,50,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t25,task_arrived,-1,27,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t26,task_arrived,-1,53,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t27,task_arrived,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t28,task_arrived,58,29,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t29,task_arrived,18,50,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t3,task_arrived,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t30,task_arrived,-1,45,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t31,task_arrived,-1,72,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t32,task_arrived,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t33,task_arrived,40,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t34,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t35,task_arrived,-1,74,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t36,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t37,task_arrived,0,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t38,task_arrived,59,44,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t39,task_arrived,35,27,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t4,task_arrived,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t5,task_arrived,17,66,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup
+0,,t6,task_arrived,-1,9,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t7,task_arrived,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t8,task_arrived,-1,42,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+0,,t9,task_arrived,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,pickup out_of_grid
+1,r0,t4,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+1,r0,t4,task_assigned,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+1,r1,t34,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+1,r1,t34,task_assigned,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+1,r2,t22,move,1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,
+1,r2,t22,task_assigned,1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+1,r3,t6,move,3,3,nearest_seed88_t0,88,nearest,astar_aipath,7,
+1,r3,t6,task_assigned,3,3,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+1,r4,t8,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+1,r4,t8,task_assigned,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+1,r5,t39,move,1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,
+1,r5,t39,task_assigned,1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+1,r6,t21,move,3,5,nearest_seed88_t0,88,nearest,astar_aipath,7,
+1,r6,t21,task_assigned,3,5,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+2,r0,t4,move,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+2,r1,t34,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+2,r2,t22,conflict,1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,overlap r3
+2,r2,t22,move,1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,
+2,r2,t22,replan,1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,dynamic obstacle or robot
+2,r3,t6,move,2,3,nearest_seed88_t0,88,nearest,astar_aipath,7,
+2,r4,t8,move,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+2,r5,t39,move,1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,
+2,r6,t21,move,3,4,nearest_seed88_t0,88,nearest,astar_aipath,7,
+3,r0,t4,move,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+3,r1,t34,move,-1,0,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+3,r2,t22,move,3,5,nearest_seed88_t0,88,nearest,astar_aipath,7,
+3,r3,t6,move,0,3,nearest_seed88_t0,88,nearest,astar_aipath,7,
+3,r4,t8,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+3,r5,t39,move,3,8,nearest_seed88_t0,88,nearest,astar_aipath,7,
+3,r6,t21,move,3,3,nearest_seed88_t0,88,nearest,astar_aipath,7,
+4,r0,t4,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+4,r1,t34,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+4,r2,t22,move,3,7,nearest_seed88_t0,88,nearest,astar_aipath,7,
+4,r3,t6,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+4,r4,t8,move,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+4,r5,t39,move,3,10,nearest_seed88_t0,88,nearest,astar_aipath,7,
+4,r6,t21,move,3,1,nearest_seed88_t0,88,nearest,astar_aipath,7,
+5,r0,t27,move,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+5,r0,t27,task_assigned,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+5,r0,t4,task_complete,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 5 out_of_grid
+5,r1,t34,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+5,r2,t22,move,3,9,nearest_seed88_t0,88,nearest,astar_aipath,7,
+5,r3,t6,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+5,r4,t8,move,-1,12,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+5,r5,t39,move,3,12,nearest_seed88_t0,88,nearest,astar_aipath,7,
+5,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,
+6,r0,t27,move,-1,11,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+6,r1,t34,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+6,r2,t22,move,3,11,nearest_seed88_t0,88,nearest,astar_aipath,7,
+6,r3,t6,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+6,r4,t8,move,-1,14,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+6,r5,t39,move,4,13,nearest_seed88_t0,88,nearest,astar_aipath,7,
+6,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+7,r0,t27,move,-1,12,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+7,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+7,r1,t19,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+7,r1,t34,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 7 out_of_grid
+7,r2,t22,move,4,13,nearest_seed88_t0,88,nearest,astar_aipath,7,
+7,r3,t6,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+7,r4,t8,move,-1,16,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+7,r5,t39,move,6,14,nearest_seed88_t0,88,nearest,astar_aipath,7,
+7,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+8,r0,t27,move,-1,12,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+8,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+8,r2,t22,move,5,14,nearest_seed88_t0,88,nearest,astar_aipath,7,
+8,r3,t6,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+8,r4,t8,move,-1,18,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+8,r5,t39,move,8,15,nearest_seed88_t0,88,nearest,astar_aipath,7,
+8,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+9,r0,t27,move,-1,12,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+9,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+9,r2,t22,move,7,14,nearest_seed88_t0,88,nearest,astar_aipath,7,
+9,r3,t6,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+9,r4,t8,move,-1,20,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+9,r5,t39,move,10,15,nearest_seed88_t0,88,nearest,astar_aipath,7,
+9,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+10,r0,t27,move,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+10,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+10,r2,t22,move,9,15,nearest_seed88_t0,88,nearest,astar_aipath,7,
+10,r3,t6,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+10,r4,t8,move,-1,22,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+10,r5,t39,move,11,16,nearest_seed88_t0,88,nearest,astar_aipath,7,
+10,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+11,r0,t27,move,-1,15,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+11,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+11,r2,t22,move,11,15,nearest_seed88_t0,88,nearest,astar_aipath,7,
+11,r3,t6,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+11,r4,t8,move,-1,24,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+11,r5,t39,move,13,17,nearest_seed88_t0,88,nearest,astar_aipath,7,
+11,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+12,r0,t27,move,-1,16,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+12,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+12,r2,t29,move,13,16,nearest_seed88_t0,88,nearest,astar_aipath,7,
+12,r2,t29,task_assigned,13,16,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+12,r2,t22,task_complete,14,17,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 12
+12,r3,t6,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+12,r4,t8,move,-1,25,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+12,r5,t39,move,15,18,nearest_seed88_t0,88,nearest,astar_aipath,7,
+12,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+13,r0,t27,move,-1,16,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+13,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+13,r2,t29,move,13,18,nearest_seed88_t0,88,nearest,astar_aipath,7,
+13,r3,t6,move,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+13,r4,t8,move,-1,27,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+13,r5,t39,move,17,19,nearest_seed88_t0,88,nearest,astar_aipath,7,
+13,r6,t21,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+14,r0,t27,move,-1,17,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+14,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+14,r2,t29,move,13,19,nearest_seed88_t0,88,nearest,astar_aipath,7,
+14,r3,t6,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+14,r4,t8,move,-1,28,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+14,r5,t39,move,19,19,nearest_seed88_t0,88,nearest,astar_aipath,7,
+14,r6,t21,move,2,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+15,r0,t27,move,-1,18,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+15,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+15,r2,t29,move,13,21,nearest_seed88_t0,88,nearest,astar_aipath,7,
+15,r3,t6,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+15,r4,t8,move,-1,29,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+15,r5,t39,move,21,20,nearest_seed88_t0,88,nearest,astar_aipath,7,
+15,r6,t21,move,0,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+16,r0,t27,move,-1,19,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+16,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+16,r2,t29,move,13,23,nearest_seed88_t0,88,nearest,astar_aipath,7,
+16,r3,t6,move,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+16,r4,t8,move,-1,30,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+16,r5,t39,move,22,21,nearest_seed88_t0,88,nearest,astar_aipath,7,
+16,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+17,r0,t27,move,-1,20,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+17,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+17,r2,t29,move,13,25,nearest_seed88_t0,88,nearest,astar_aipath,7,
+17,r3,t6,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+17,r4,t8,move,-1,32,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+17,r5,t39,move,24,22,nearest_seed88_t0,88,nearest,astar_aipath,7,
+17,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+18,r0,t27,move,-1,21,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+18,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+18,r2,t29,move,13,27,nearest_seed88_t0,88,nearest,astar_aipath,7,
+18,r3,t6,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+18,r4,t8,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+18,r5,t39,move,26,23,nearest_seed88_t0,88,nearest,astar_aipath,7,
+18,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+19,r0,t27,move,-1,21,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+19,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+19,r2,t29,move,13,29,nearest_seed88_t0,88,nearest,astar_aipath,7,
+19,r3,t25,move,-1,9,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+19,r3,t25,task_assigned,-1,9,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+19,r3,t6,task_complete,-1,9,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 19 out_of_grid
+19,r4,t8,move,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+19,r5,t39,move,28,23,nearest_seed88_t0,88,nearest,astar_aipath,7,
+19,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+20,r0,t27,move,-1,22,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+20,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+20,r2,t29,move,13,31,nearest_seed88_t0,88,nearest,astar_aipath,7,
+20,r3,t25,move,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+20,r4,t8,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+20,r5,t39,move,30,24,nearest_seed88_t0,88,nearest,astar_aipath,7,
+20,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+21,r0,t27,move,-1,23,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+21,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+21,r2,t29,move,13,33,nearest_seed88_t0,88,nearest,astar_aipath,7,
+21,r3,t25,move,-1,12,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+21,r4,t8,move,-1,39,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+21,r5,t39,move,31,25,nearest_seed88_t0,88,nearest,astar_aipath,7,
+21,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+22,r0,t27,move,-1,24,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+22,r1,t19,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+22,r2,t29,move,14,35,nearest_seed88_t0,88,nearest,astar_aipath,7,
+22,r3,t25,move,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+22,r4,t24,move,-1,41,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+22,r4,t24,task_assigned,-1,41,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+22,r4,t8,task_complete,-1,42,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 22 out_of_grid
+22,r5,t28,move,33,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+22,r5,t28,task_assigned,33,26,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+22,r5,t39,task_complete,35,27,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 22
+22,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+23,r0,t27,move,-1,25,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+23,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+23,r1,t11,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+23,r1,t19,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 23 out_of_grid
+23,r2,t29,move,14,37,nearest_seed88_t0,88,nearest,astar_aipath,7,
+23,r3,t25,move,-1,15,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+23,r4,t24,move,-1,42,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+23,r5,t28,move,35,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+23,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+24,r0,t27,move,-1,25,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+24,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+24,r2,t29,move,14,39,nearest_seed88_t0,88,nearest,astar_aipath,7,
+24,r3,t25,move,-1,17,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+24,r4,t24,move,-1,42,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+24,r5,t28,move,37,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+24,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+25,r0,t32,move,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+25,r0,t32,task_assigned,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+25,r0,t27,task_complete,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 25 out_of_grid
+25,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+25,r2,t29,move,14,41,nearest_seed88_t0,88,nearest,astar_aipath,7,
+25,r3,t25,move,-1,19,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+25,r4,t24,move,-1,42,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+25,r5,t28,move,39,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+25,r6,t21,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+26,r0,t32,move,-1,27,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+26,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+26,r2,t29,move,14,43,nearest_seed88_t0,88,nearest,astar_aipath,7,
+26,r3,t25,move,-1,21,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+26,r4,t24,move,-1,42,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+26,r5,t28,move,41,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+26,r6,t37,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+26,r6,t37,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+26,r6,t21,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 26 out_of_grid
+27,r0,t32,move,-1,29,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+27,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+27,r2,t29,move,15,45,nearest_seed88_t0,88,nearest,astar_aipath,7,
+27,r3,t25,move,-1,22,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+27,r4,t24,move,-1,43,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+27,r5,t28,move,43,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+27,r6,t37,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+28,r0,t30,move,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+28,r0,t30,task_assigned,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+28,r0,t32,task_complete,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 28 out_of_grid
+28,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+28,r2,t29,move,15,47,nearest_seed88_t0,88,nearest,astar_aipath,7,
+28,r3,t25,move,-1,24,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+28,r4,t24,move,-1,44,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+28,r5,t28,move,45,26,nearest_seed88_t0,88,nearest,astar_aipath,7,
+28,r6,t37,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+29,r0,t30,move,-1,32,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+29,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+29,r2,t29,move,17,48,nearest_seed88_t0,88,nearest,astar_aipath,7,
+29,r3,t1,move,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+29,r3,t1,task_assigned,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+29,r3,t25,task_complete,-1,27,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 29 out_of_grid
+29,r4,t24,move,-1,46,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+29,r5,t28,move,47,27,nearest_seed88_t0,88,nearest,astar_aipath,7,
+29,r6,t37,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+30,r0,t30,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+30,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+30,r2,t20,move,18,50,nearest_seed88_t0,88,nearest,astar_aipath,7,
+30,r2,t20,task_assigned,18,50,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+30,r2,t29,task_complete,18,50,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 30
+30,r3,t1,move,-1,27,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+30,r4,t24,move,-1,47,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+30,r5,t28,move,49,27,nearest_seed88_t0,88,nearest,astar_aipath,7,
+30,r6,t37,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+31,r0,t30,move,-1,35,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+31,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+31,r2,t20,move,17,51,nearest_seed88_t0,88,nearest,astar_aipath,7,
+31,r3,t1,move,-1,29,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+31,r4,t24,move,-1,48,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+31,r5,t28,move,51,28,nearest_seed88_t0,88,nearest,astar_aipath,7,
+31,r6,t37,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+32,r0,t30,move,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+32,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+32,r2,t20,move,16,52,nearest_seed88_t0,88,nearest,astar_aipath,7,
+32,r3,t1,move,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+32,r4,t5,move,-1,50,nearest_seed88_t0,88,nearest,astar_aipath,7,
+32,r4,t5,task_assigned,-1,50,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+32,r4,t24,task_complete,0,50,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 32
+32,r5,t28,move,53,28,nearest_seed88_t0,88,nearest,astar_aipath,7,
+32,r6,t16,move,0,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+32,r6,t16,task_assigned,0,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+32,r6,t37,task_complete,0,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 32 out_of_grid
+33,r0,t30,move,-1,37,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+33,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+33,r2,t20,move,14,53,nearest_seed88_t0,88,nearest,astar_aipath,7,
+33,r3,t1,move,-1,33,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+33,r4,t5,move,1,51,nearest_seed88_t0,88,nearest,astar_aipath,7,
+33,r5,t28,move,55,28,nearest_seed88_t0,88,nearest,astar_aipath,7,
+33,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+34,r0,t30,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+34,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+34,r2,t20,move,13,54,nearest_seed88_t0,88,nearest,astar_aipath,7,
+34,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+34,r4,t5,move,2,52,nearest_seed88_t0,88,nearest,astar_aipath,7,
+34,r5,t28,move,57,28,nearest_seed88_t0,88,nearest,astar_aipath,7,
+34,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+35,r0,t30,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+35,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+35,r2,t20,move,11,56,nearest_seed88_t0,88,nearest,astar_aipath,7,
+35,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+35,r4,t5,move,4,54,nearest_seed88_t0,88,nearest,astar_aipath,7,
+35,r5,t38,move,58,29,nearest_seed88_t0,88,nearest,astar_aipath,7,
+35,r5,t38,task_assigned,58,29,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+35,r5,t28,task_complete,58,29,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 35
+35,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+36,r0,t30,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+36,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+36,r2,t20,move,10,57,nearest_seed88_t0,88,nearest,astar_aipath,7,
+36,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+36,r4,t5,move,5,55,nearest_seed88_t0,88,nearest,astar_aipath,7,
+36,r5,t38,move,58,30,nearest_seed88_t0,88,nearest,astar_aipath,7,
+36,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+37,r0,t30,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+37,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+37,r2,t20,move,8,58,nearest_seed88_t0,88,nearest,astar_aipath,7,
+37,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+37,r4,t5,move,7,55,nearest_seed88_t0,88,nearest,astar_aipath,7,
+37,r5,t38,move,58,32,nearest_seed88_t0,88,nearest,astar_aipath,7,
+37,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+38,r0,t30,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+38,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+38,r2,t13,move,6,58,nearest_seed88_t0,88,nearest,astar_aipath,7,
+38,r2,t13,task_assigned,6,58,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+38,r2,t20,task_complete,6,58,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 38
+38,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+38,r4,t5,move,9,56,nearest_seed88_t0,88,nearest,astar_aipath,7,
+38,r5,t38,move,58,34,nearest_seed88_t0,88,nearest,astar_aipath,7,
+38,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+39,r0,t30,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+39,r1,t11,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+39,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+39,r4,t5,move,11,57,nearest_seed88_t0,88,nearest,astar_aipath,7,
+39,r5,t38,move,58,36,nearest_seed88_t0,88,nearest,astar_aipath,7,
+39,r6,t16,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+40,r0,t30,move,-1,39,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+40,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+40,r1,t7,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+40,r1,t11,task_complete,-1,0,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 40 out_of_grid
+40,r2,t13,move,7,59,nearest_seed88_t0,88,nearest,astar_aipath,7,
+40,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+40,r4,t5,move,12,58,nearest_seed88_t0,88,nearest,astar_aipath,7,
+40,r5,t38,move,58,38,nearest_seed88_t0,88,nearest,astar_aipath,7,
+40,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+40,r6,t9,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+40,r6,t16,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 40 out_of_grid
+41,r0,t30,move,-1,41,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+41,r1,t7,move,-1,0,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+41,r2,t13,move,9,60,nearest_seed88_t0,88,nearest,astar_aipath,7,
+41,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+41,r4,t5,move,14,60,nearest_seed88_t0,88,nearest,astar_aipath,7,
+41,r5,t38,move,58,40,nearest_seed88_t0,88,nearest,astar_aipath,7,
+41,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+42,r0,t30,move,-1,43,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+42,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+42,r2,t13,move,11,61,nearest_seed88_t0,88,nearest,astar_aipath,7,
+42,r3,t1,move,-1,34,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+42,r4,t5,move,15,61,nearest_seed88_t0,88,nearest,astar_aipath,7,
+42,r5,t38,move,59,42,nearest_seed88_t0,88,nearest,astar_aipath,7,
+42,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+43,r0,t26,move,-1,44,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+43,r0,t26,task_assigned,-1,44,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+43,r0,t30,task_complete,-1,45,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 43 out_of_grid
+43,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+43,r2,t13,move,12,62,nearest_seed88_t0,88,nearest,astar_aipath,7,
+43,r3,t1,move,-1,35,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+43,r4,t5,move,16,63,nearest_seed88_t0,88,nearest,astar_aipath,7,
+43,r5,t12,move,59,44,nearest_seed88_t0,88,nearest,astar_aipath,7,
+43,r5,t12,task_assigned,59,44,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+43,r5,t38,task_complete,59,44,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 43
+43,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+44,r0,t26,move,-1,45,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+44,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+44,r2,t13,move,14,63,nearest_seed88_t0,88,nearest,astar_aipath,7,
+44,r3,t1,move,-1,35,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+44,r4,t5,move,16,65,nearest_seed88_t0,88,nearest,astar_aipath,7,
+44,r5,t12,move,59,45,nearest_seed88_t0,88,nearest,astar_aipath,7,
+44,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+45,r0,t26,move,-1,47,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+45,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+45,r2,t13,move,16,64,nearest_seed88_t0,88,nearest,astar_aipath,7,
+45,r3,t3,move,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+45,r3,t3,task_assigned,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+45,r3,t1,task_complete,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 45 out_of_grid
+45,r4,t23,move,17,66,nearest_seed88_t0,88,nearest,astar_aipath,7,
+45,r4,t23,task_assigned,17,66,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+45,r4,t5,task_complete,17,66,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 45
+45,r5,t12,move,58,47,nearest_seed88_t0,88,nearest,astar_aipath,7,
+45,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+46,r0,t26,move,-1,49,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+46,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+46,r2,t13,move,18,65,nearest_seed88_t0,88,nearest,astar_aipath,7,
+46,r3,t3,move,-1,35,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+46,r4,t23,move,18,66,nearest_seed88_t0,88,nearest,astar_aipath,7,
+46,r5,t12,move,58,49,nearest_seed88_t0,88,nearest,astar_aipath,7,
+46,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+47,r0,t26,move,-1,51,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+47,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+47,r2,t13,move,20,66,nearest_seed88_t0,88,nearest,astar_aipath,7,
+47,r3,t3,move,-1,33,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+47,r4,t23,move,20,67,nearest_seed88_t0,88,nearest,astar_aipath,7,
+47,r5,t10,move,57,51,nearest_seed88_t0,88,nearest,astar_aipath,7,
+47,r5,t10,task_assigned,57,51,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+47,r5,t12,task_complete,57,51,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 47
+47,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+48,r0,t18,move,-1,52,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+48,r0,t18,task_assigned,-1,52,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+48,r0,t26,task_complete,-1,53,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 48 out_of_grid
+48,r1,t7,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+48,r2,t13,move,21,67,nearest_seed88_t0,88,nearest,astar_aipath,7,
+48,r3,t3,move,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+48,r4,t23,move,22,68,nearest_seed88_t0,88,nearest,astar_aipath,7,
+48,r5,t10,move,56,51,nearest_seed88_t0,88,nearest,astar_aipath,7,
+48,r6,t9,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+49,r0,t18,move,-1,54,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+49,r1,t7,move,-1,1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+49,r2,t13,move,23,68,nearest_seed88_t0,88,nearest,astar_aipath,7,
+49,r3,t3,move,-1,29,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+49,r4,t23,move,24,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+49,r5,t10,move,56,49,nearest_seed88_t0,88,nearest,astar_aipath,7,
+49,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+49,r6,t15,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+49,r6,t9,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 49 out_of_grid
+50,r0,t18,move,-1,54,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+50,r1,t7,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+50,r2,t13,move,25,68,nearest_seed88_t0,88,nearest,astar_aipath,7,
+50,r3,t3,move,-1,28,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+50,r4,t23,move,26,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+50,r5,t10,move,56,47,nearest_seed88_t0,88,nearest,astar_aipath,7,
+50,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+51,r0,t18,move,-1,55,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+51,r1,t7,move,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+51,r2,t13,move,27,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+51,r3,t3,move,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+51,r4,t23,move,28,70,nearest_seed88_t0,88,nearest,astar_aipath,7,
+51,r5,t10,move,56,45,nearest_seed88_t0,88,nearest,astar_aipath,7,
+51,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+52,r0,t18,move,-1,56,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+52,r1,t7,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+52,r2,t13,move,29,70,nearest_seed88_t0,88,nearest,astar_aipath,7,
+52,r3,t3,move,-1,24,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+52,r4,t23,move,29,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+52,r5,t10,move,56,43,nearest_seed88_t0,88,nearest,astar_aipath,7,
+52,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+53,r0,t35,move,-1,57,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+53,r0,t35,task_assigned,-1,57,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+53,r0,t18,task_complete,-1,58,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 53 out_of_grid
+53,r1,t7,move,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+53,r2,t31,move,30,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+53,r2,t31,task_assigned,30,71,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+53,r2,t13,task_complete,31,71,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 53
+53,r3,t3,move,-1,22,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+53,r4,t23,move,31,72,nearest_seed88_t0,88,nearest,astar_aipath,7,
+53,r5,t10,move,56,41,nearest_seed88_t0,88,nearest,astar_aipath,7,
+53,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+54,r0,t35,move,-1,59,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+54,r1,t7,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+54,r2,t31,move,31,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+54,r3,t3,move,-1,20,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+54,r4,t0,move,33,73,nearest_seed88_t0,88,nearest,astar_aipath,7,
+54,r4,t0,task_assigned,33,73,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest
+54,r4,t23,task_complete,34,73,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 54
+54,r5,t10,move,56,39,nearest_seed88_t0,88,nearest,astar_aipath,7,
+54,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+55,r0,t35,move,-1,61,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+55,r1,t7,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+55,r2,t31,move,30,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+55,r3,t3,move,-1,19,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+55,r4,t0,move,34,73,nearest_seed88_t0,88,nearest,astar_aipath,7,
+55,r5,t10,move,56,37,nearest_seed88_t0,88,nearest,astar_aipath,7,
+55,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+56,r0,t35,move,-1,62,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+56,r1,t7,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+56,r2,t31,move,28,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+56,r3,t3,move,-1,17,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+56,r4,t0,move,33,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+56,r5,t10,move,56,35,nearest_seed88_t0,88,nearest,astar_aipath,7,
+56,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+57,r0,t35,move,-1,64,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+57,r1,t17,move,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+57,r1,t17,task_assigned,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+57,r1,t7,task_complete,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 57 out_of_grid
+57,r2,t31,move,26,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+57,r3,t3,move,-1,15,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+57,r4,t0,move,33,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+57,r5,t10,move,56,33,nearest_seed88_t0,88,nearest,astar_aipath,7,
+57,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+58,r0,t35,move,-1,66,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+58,r1,t17,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+58,r2,t31,move,24,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+58,r3,t36,move,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+58,r3,t36,task_assigned,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+58,r3,t3,task_complete,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 58 out_of_grid
+58,r4,t0,move,33,67,nearest_seed88_t0,88,nearest,astar_aipath,7,
+58,r5,t10,move,57,31,nearest_seed88_t0,88,nearest,astar_aipath,7,
+58,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+59,r0,t35,move,-1,68,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+59,r1,t17,move,-1,6,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+59,r2,t31,move,22,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+59,r3,t36,move,-1,13,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+59,r4,t0,move,33,65,nearest_seed88_t0,88,nearest,astar_aipath,7,
+59,r5,t10,move,57,29,nearest_seed88_t0,88,nearest,astar_aipath,7,
+59,r6,t15,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+60,r0,t35,move,-1,70,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+60,r1,t17,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+60,r2,t31,move,20,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+60,r3,t36,move,-1,11,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+60,r4,t0,move,33,63,nearest_seed88_t0,88,nearest,astar_aipath,7,
+60,r5,t10,move,58,27,nearest_seed88_t0,88,nearest,astar_aipath,7,
+60,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+60,r6,t14,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+60,r6,t15,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 60 out_of_grid
+61,r0,t35,move,-1,72,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+61,r1,t17,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+61,r2,t31,move,18,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+61,r3,t36,move,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+61,r4,t0,move,33,61,nearest_seed88_t0,88,nearest,astar_aipath,7,
+61,r5,t10,move,58,25,nearest_seed88_t0,88,nearest,astar_aipath,7,
+61,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+62,r0,t33,move,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+62,r0,t33,task_assigned,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+62,r0,t35,task_complete,-1,74,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 62 out_of_grid
+62,r1,t17,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+62,r2,t31,move,16,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+62,r3,t36,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+62,r4,t0,move,33,59,nearest_seed88_t0,88,nearest,astar_aipath,7,
+62,r5,t10,move,58,23,nearest_seed88_t0,88,nearest,astar_aipath,7,
+62,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+63,r0,t33,move,-1,74,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+63,r1,t17,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+63,r2,t31,move,14,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+63,r3,t36,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+63,r4,t0,move,33,57,nearest_seed88_t0,88,nearest,astar_aipath,7,
+63,r5,t10,move,58,21,nearest_seed88_t0,88,nearest,astar_aipath,7,
+63,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+64,r0,t33,move,-1,72,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+64,r1,t17,conflict,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,overlap r3 out_of_grid
+64,r1,t17,move,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+64,r1,t17,replan,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,dynamic obstacle or robot out_of_grid
+64,r2,t31,move,12,71,nearest_seed88_t0,88,nearest,astar_aipath,7,
+64,r3,t36,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+64,r4,t0,move,33,55,nearest_seed88_t0,88,nearest,astar_aipath,7,
+64,r5,t10,move,58,19,nearest_seed88_t0,88,nearest,astar_aipath,7,
+64,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+65,r0,t33,move,-1,71,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+65,r1,t17,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+65,r2,t31,move,10,70,nearest_seed88_t0,88,nearest,astar_aipath,7,
+65,r3,t36,move,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+65,r4,t0,move,33,53,nearest_seed88_t0,88,nearest,astar_aipath,7,
+65,r5,t10,move,58,17,nearest_seed88_t0,88,nearest,astar_aipath,7,
+65,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+66,r0,t33,move,-1,69,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+66,r1,t17,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+66,r2,t31,move,8,70,nearest_seed88_t0,88,nearest,astar_aipath,7,
+66,r3,t36,move,-1,3,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+66,r4,t0,move,33,51,nearest_seed88_t0,88,nearest,astar_aipath,7,
+66,r5,t10,move,58,15,nearest_seed88_t0,88,nearest,astar_aipath,7,
+66,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+67,r0,t33,move,-1,68,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+67,r1,t17,move,-1,0,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+67,r2,t31,move,6,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+67,r3,t36,move,-1,1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+67,r4,t0,move,33,49,nearest_seed88_t0,88,nearest,astar_aipath,7,
+67,r5,t10,move,58,13,nearest_seed88_t0,88,nearest,astar_aipath,7,
+67,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+68,r0,t33,move,-1,67,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+68,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+68,r2,t31,move,4,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+68,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+68,r4,t0,move,33,47,nearest_seed88_t0,88,nearest,astar_aipath,7,
+68,r5,t10,move,58,11,nearest_seed88_t0,88,nearest,astar_aipath,7,
+68,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+69,r0,t33,move,-1,65,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+69,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+69,r2,t31,move,2,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+69,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+69,r4,t0,move,33,45,nearest_seed88_t0,88,nearest,astar_aipath,7,
+69,r5,t10,move,58,9,nearest_seed88_t0,88,nearest,astar_aipath,7,
+69,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+70,r0,t33,move,-1,64,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+70,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+70,r2,t31,move,0,69,nearest_seed88_t0,88,nearest,astar_aipath,7,
+70,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+70,r4,t0,move,33,43,nearest_seed88_t0,88,nearest,astar_aipath,7,
+70,r5,t10,move,58,7,nearest_seed88_t0,88,nearest,astar_aipath,7,
+70,r6,t14,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+71,r0,t33,move,-1,62,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+71,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+71,r2,t31,move,-1,69,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+71,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+71,r4,t0,move,33,41,nearest_seed88_t0,88,nearest,astar_aipath,7,
+71,r5,t10,move,58,5,nearest_seed88_t0,88,nearest,astar_aipath,7,
+71,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+71,r6,t2,task_assigned,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,nearest out_of_grid
+71,r6,t14,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 71 out_of_grid
+72,r0,t33,move,-1,61,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+72,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+72,r2,t31,move,-1,69,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+72,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+72,r4,t0,move,33,39,nearest_seed88_t0,88,nearest,astar_aipath,7,
+72,r5,t10,move,57,4,nearest_seed88_t0,88,nearest,astar_aipath,7,
+72,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+73,r0,t33,move,-1,59,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+73,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+73,r2,t31,move,-1,69,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+73,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+73,r4,t0,move,33,37,nearest_seed88_t0,88,nearest,astar_aipath,7,
+73,r5,t10,move,56,2,nearest_seed88_t0,88,nearest,astar_aipath,7,
+73,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+74,r0,t33,move,-1,58,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+74,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+74,r2,t31,move,-1,70,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+74,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+74,r4,t0,move,33,35,nearest_seed88_t0,88,nearest,astar_aipath,7,
+74,r5,,idle,55,0,nearest_seed88_t0,88,nearest,astar_aipath,7,no task
+74,r5,t10,task_complete,55,0,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 74
+74,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+75,r0,t33,move,-1,56,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+75,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+75,r2,t31,move,-1,72,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+75,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+75,r4,t0,move,33,34,nearest_seed88_t0,88,nearest,astar_aipath,7,
+75,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+76,r0,t33,move,-1,54,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+76,r1,t17,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+76,r2,t31,move,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+76,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+76,r4,t0,move,32,32,nearest_seed88_t0,88,nearest,astar_aipath,7,
+76,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+77,r0,t33,move,-1,53,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+77,r1,,idle,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,no task out_of_grid
+77,r1,t17,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 77 out_of_grid
+77,r2,t31,move,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+77,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+77,r4,t0,move,32,30,nearest_seed88_t0,88,nearest,astar_aipath,7,
+77,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+78,r0,t33,move,-1,51,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+78,r2,t31,move,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+78,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+78,r4,t0,move,33,28,nearest_seed88_t0,88,nearest,astar_aipath,7,
+78,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+79,r0,t33,move,-1,49,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+79,r2,t31,move,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+79,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+79,r4,t0,move,34,27,nearest_seed88_t0,88,nearest,astar_aipath,7,
+79,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+80,r0,t33,move,-1,47,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+80,r2,t31,move,-1,73,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+80,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+80,r4,t0,move,35,25,nearest_seed88_t0,88,nearest,astar_aipath,7,
+80,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+81,r0,t33,move,-1,45,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+81,r2,,idle,-1,72,nearest_seed88_t0,88,nearest,astar_aipath,7,no task out_of_grid
+81,r2,t31,task_complete,-1,72,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 81 out_of_grid
+81,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+81,r4,t0,move,36,23,nearest_seed88_t0,88,nearest,astar_aipath,7,
+81,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+82,r0,t33,move,-1,43,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+82,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+82,r4,t0,move,37,21,nearest_seed88_t0,88,nearest,astar_aipath,7,
+82,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+83,r0,t33,move,-1,41,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+83,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+83,r4,t0,move,38,19,nearest_seed88_t0,88,nearest,astar_aipath,7,
+83,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+84,r0,t33,move,-1,39,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+84,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+84,r4,t0,move,39,18,nearest_seed88_t0,88,nearest,astar_aipath,7,
+84,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+85,r0,t33,move,-1,38,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+85,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+85,r4,t0,move,40,16,nearest_seed88_t0,88,nearest,astar_aipath,7,
+85,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+86,r0,t33,move,-1,36,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+86,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+86,r4,t0,move,40,14,nearest_seed88_t0,88,nearest,astar_aipath,7,
+86,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+87,r0,t33,move,-1,35,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+87,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+87,r4,t0,move,42,12,nearest_seed88_t0,88,nearest,astar_aipath,7,
+87,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+88,r0,t33,move,-1,33,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+88,r3,t36,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+88,r4,t0,move,43,11,nearest_seed88_t0,88,nearest,astar_aipath,7,
+88,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+89,r0,t33,move,-1,32,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+89,r3,,idle,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,no task out_of_grid
+89,r3,t36,task_complete,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 89 out_of_grid
+89,r4,t0,move,44,10,nearest_seed88_t0,88,nearest,astar_aipath,7,
+89,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+90,r0,t33,move,-1,31,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+90,r4,t0,move,46,8,nearest_seed88_t0,88,nearest,astar_aipath,7,
+90,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+91,r0,t33,move,-1,29,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+91,r4,t0,move,47,7,nearest_seed88_t0,88,nearest,astar_aipath,7,
+91,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+92,r0,t33,move,-1,28,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+92,r4,t0,move,49,5,nearest_seed88_t0,88,nearest,astar_aipath,7,
+92,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+93,r0,t33,move,-1,26,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+93,r4,t0,move,50,4,nearest_seed88_t0,88,nearest,astar_aipath,7,
+93,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+94,r0,t33,move,-1,25,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+94,r4,t0,move,51,2,nearest_seed88_t0,88,nearest,astar_aipath,7,
+94,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+95,r0,t33,move,-1,23,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+95,r4,t0,move,51,0,nearest_seed88_t0,88,nearest,astar_aipath,7,
+95,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+96,r0,t33,move,-1,22,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+96,r4,t0,move,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+96,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+97,r0,t33,move,-1,21,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+97,r4,t0,move,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+97,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+98,r0,t33,move,-1,19,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+98,r4,t0,move,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+98,r6,t2,move,-1,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+99,r0,t33,move,-1,18,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+99,r4,t0,move,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+99,r6,t2,move,0,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+100,r0,t33,move,-1,16,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+100,r4,,idle,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,no task out_of_grid
+100,r4,t0,task_complete,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 100 out_of_grid
+100,r6,t2,move,2,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+101,r0,t33,move,-1,14,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+101,r6,t2,move,4,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+102,r0,t33,move,-1,12,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+102,r6,t2,move,6,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+103,r0,t33,move,-1,11,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+103,r6,t2,move,8,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+104,r0,t33,move,-1,10,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+104,r6,t2,move,10,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+105,r0,t33,move,-1,8,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+105,r6,t2,move,12,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+106,r0,t33,move,-1,7,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+106,r6,t2,move,14,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+107,r0,t33,move,-1,5,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+107,r6,t2,move,16,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+108,r0,t33,move,-1,4,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+108,r6,t2,move,18,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+109,r0,t33,move,-1,2,nearest_seed88_t0,88,nearest,astar_aipath,7,
+109,r6,t2,move,20,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+110,r0,t33,move,0,1,nearest_seed88_t0,88,nearest,astar_aipath,7,
+110,r6,t2,move,22,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+111,r0,t33,move,1,0,nearest_seed88_t0,88,nearest,astar_aipath,7,
+111,r6,t2,move,24,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+112,r0,t33,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+112,r6,t2,move,26,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+113,r0,t33,move,3,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+113,r6,t2,move,28,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+114,r0,t33,move,4,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+114,r6,t2,move,30,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+115,r0,t33,move,5,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+115,r6,t2,move,32,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+116,r0,t33,move,7,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+116,r6,t2,move,34,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+117,r0,t33,move,8,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+117,r6,t2,move,36,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+118,r0,t33,move,9,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+118,r6,t2,move,38,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+119,r0,t33,move,11,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+119,r6,t2,move,40,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+120,r0,t33,move,12,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+120,r6,t2,move,42,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+121,r0,t33,move,14,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+121,r6,t2,move,43,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+122,r0,t33,move,15,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+122,r6,t2,move,45,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+123,r0,t33,move,16,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+123,r6,t2,move,47,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+124,r0,t33,move,18,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+124,r6,t2,move,49,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+125,r0,t33,move,20,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+125,r6,t2,move,51,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+126,r0,t33,move,22,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+126,r6,t2,move,53,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+127,r0,t33,move,24,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+127,r6,t2,move,55,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+128,r0,t33,move,25,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+128,r6,t2,move,56,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+129,r0,t33,move,27,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+129,r6,t2,move,57,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+130,r0,t33,move,27,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+130,r6,t2,move,59,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+131,r0,t33,move,27,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+131,r6,t2,move,61,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+132,r0,t33,move,28,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+132,r6,t2,move,63,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+133,r0,t33,move,29,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+133,r6,t2,move,64,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+134,r0,t33,move,31,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+134,r6,t2,move,66,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+135,r0,t33,move,32,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+135,r6,t2,move,68,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+136,r0,t33,move,34,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+136,r6,t2,move,70,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+137,r0,t33,move,36,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+137,r6,t2,move,72,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+138,r0,t33,move,37,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,out_of_grid
+138,r6,,idle,73,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,no task out_of_grid
+138,r6,t2,task_complete,74,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 138 out_of_grid
+139,r0,,idle,39,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,no task out_of_grid
+139,r0,t33,task_complete,40,-1,nearest_seed88_t0,88,nearest,astar_aipath,7,latency 139 out_of_grid
