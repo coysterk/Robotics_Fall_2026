@@ -16,3 +16,10 @@ qlearning_seed22_t0,22,qlearning,astar_aipath,6,6,6,40,33.667,0.158,380.943,1,0
 auction_seed22_t0,22,auction,astar_aipath,6,6,6,41,34.167,0.167,385.395,0,0
 nearest_seed22_t3,22,nearest,astar_aipath,6,6,6,41,34.333,0.163,388.424,0,0
 nearest_seed22_t4,22,nearest,astar_aipath,6,6,6,41,34.333,0.163,388.19,0,0
+nearest_seed22_t5,22,nearest,astar_aipath,6,6,6,41,34.333,0.163,388.155,0,0
+nearest_seed22_t6,22,nearest,astar_aipath,6,6,6,41,34.333,0.163,388.168,0,0
+nearest_seed22_t7,22,nearest,astar_aipath,6,6,6,41,34.333,0.163,388.196,0,0
+nearest_seed22_t8,22,nearest,astar_aipath,6,36,36,147,53.111,0.247,1292.962,0,0
+qlearning_seed72_t0,72,qlearning,astar_aipath,6,36,36,128,53,0.208,1180.484,2,0
+qlearning_seed72_t1,72,qlearning,astar_aipath,6,36,36,132,54.361,0.212,1207.605,2,0
+qlearning_seed72_t2,72,qlearning,astar_aipath,7,32,32,143,48.25,0.335,1298.113,22,0

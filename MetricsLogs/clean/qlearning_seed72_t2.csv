@@ -1,0 +1,769 @@
+tick,robot_id,task_id,event_type,cell_x,cell_y,run_id,seed,allocator,planner,fleet_size,detail
+0,,t0,task_arrived,15,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t1,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t10,task_arrived,15,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t11,task_arrived,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t12,task_arrived,45,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t13,task_arrived,-1,72,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t14,task_arrived,-1,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t15,task_arrived,60,13,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t16,task_arrived,-1,56,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t17,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t18,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t19,task_arrived,57,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t2,task_arrived,11,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t20,task_arrived,30,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t21,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t22,task_arrived,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t23,task_arrived,36,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t24,task_arrived,55,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t25,task_arrived,68,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t26,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t27,task_arrived,-1,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t28,task_arrived,33,70,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t29,task_arrived,-1,68,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t3,task_arrived,17,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t30,task_arrived,-1,30,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t31,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t4,task_arrived,60,55,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t5,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t6,task_arrived,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t7,task_arrived,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+0,,t8,task_arrived,0,50,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup
+0,,t9,task_arrived,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,pickup out_of_grid
+1,r0,t22,move,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+1,r0,t22,task_assigned,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+1,r1,t10,move,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+1,r1,t10,task_assigned,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+1,r2,t30,move,1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+1,r2,t30,task_assigned,1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+1,r3,t3,move,3,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+1,r3,t3,task_assigned,3,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+1,r4,t14,move,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+1,r4,t14,task_assigned,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+1,r5,t26,move,1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+1,r5,t26,task_assigned,1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+1,r6,t17,move,3,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+1,r6,t17,task_assigned,3,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+2,r0,t22,move,-1,2,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+2,r1,t10,move,-1,2,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+2,r2,t30,move,1,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+2,r3,t3,move,4,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+2,r4,t14,move,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+2,r5,t26,move,2,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+2,r6,t17,move,3,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+3,r0,t22,move,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+3,r1,t10,move,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+3,r2,t30,move,2,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+3,r3,t3,move,6,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+3,r4,t14,move,-1,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+3,r5,t26,conflict,2,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,overlap r6
+3,r5,t26,move,2,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+3,r5,t26,replan,2,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,dynamic obstacle or robot
+3,r6,t17,move,2,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+4,r0,t22,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+4,r1,t10,move,1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+4,r2,t30,move,3,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+4,r3,t3,move,8,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+4,r4,t14,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+4,r5,t26,move,0,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+4,r6,t17,move,0,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+5,r0,t22,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+5,r1,t10,move,3,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+5,r2,t30,move,2,9,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+5,r3,t3,move,10,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+5,r4,t14,move,-1,10,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+5,r5,t26,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+5,r6,t17,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+6,r0,t22,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+6,r1,t10,move,5,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+6,r2,t30,move,0,11,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+6,r3,t3,move,12,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+6,r4,t14,move,-1,12,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+6,r5,t26,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+6,r6,t17,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+7,r0,t22,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+7,r1,t10,move,7,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+7,r2,t30,move,-1,12,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+7,r3,t3,move,14,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+7,r4,t14,move,-1,14,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+7,r5,t26,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+7,r6,t17,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+8,r0,t22,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+8,r1,t10,move,8,2,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+8,r2,t30,move,-1,14,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+8,r3,t9,move,16,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+8,r3,t9,task_assigned,16,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+8,r3,t3,task_complete,17,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 8
+8,r4,t14,move,-1,16,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+8,r5,t26,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+8,r6,t17,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+9,r0,t22,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+9,r1,t10,move,10,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+9,r2,t30,move,-1,15,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+9,r3,t9,move,17,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+9,r4,t14,move,-1,18,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+9,r5,t26,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+9,r6,t17,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+10,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+10,r0,t11,task_assigned,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+10,r0,t22,task_complete,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 10 out_of_grid
+10,r1,t10,move,12,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+10,r2,t30,move,-1,17,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+10,r3,t9,move,18,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+10,r4,t14,move,-1,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+10,r5,t26,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+10,r6,t17,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+11,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+11,r1,t10,move,13,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+11,r2,t30,move,-1,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+11,r3,t9,move,19,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+11,r4,t14,move,-1,21,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+11,r5,t26,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+11,r6,t17,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+12,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+12,r1,t24,move,15,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+12,r1,t24,task_assigned,15,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+12,r1,t10,task_complete,15,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 12
+12,r2,t30,move,-1,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+12,r3,t9,move,20,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+12,r4,t13,move,-1,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+12,r4,t13,task_assigned,-1,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+12,r4,t14,task_complete,-1,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 12 out_of_grid
+12,r5,t26,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+12,r6,t17,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+13,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+13,r1,t24,move,17,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+13,r2,t30,move,-1,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+13,r3,t9,move,21,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+13,r4,t13,move,-1,24,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+13,r5,t26,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+13,r6,t17,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+14,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+14,r1,t24,move,19,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+14,r2,t30,move,-1,24,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+14,r3,t9,move,21,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+14,r4,t13,move,-1,26,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+14,r5,t26,move,-1,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+14,r6,t17,move,-1,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+15,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+15,r1,t24,move,21,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+15,r2,t30,move,-1,26,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+15,r3,t9,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+15,r4,t13,move,-1,28,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+15,r5,t26,move,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+15,r6,t17,move,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+16,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+16,r1,t24,move,23,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+16,r2,t30,move,-1,27,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+16,r3,t9,move,23,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+16,r4,t13,move,-1,30,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+16,r5,t26,move,-1,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+16,r6,t17,move,-1,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+17,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+17,r1,t24,move,25,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+17,r2,t29,move,-1,29,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+17,r2,t29,task_assigned,-1,29,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+17,r2,t30,task_complete,-1,30,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 17 out_of_grid
+17,r3,t23,move,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+17,r3,t23,task_assigned,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+17,r3,t9,task_complete,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 17 out_of_grid
+17,r4,t13,move,-1,32,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+17,r5,t26,move,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+17,r6,t17,move,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+18,r0,t11,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+18,r1,t24,move,27,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+18,r2,t29,move,-1,31,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+18,r3,t23,move,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+18,r4,t13,move,-1,34,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+18,r5,t26,move,-1,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+18,r6,t17,move,-1,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+19,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+19,r1,t24,move,29,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+19,r2,t29,move,-1,33,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+19,r3,t23,move,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+19,r4,t13,move,-1,36,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+19,r5,t26,move,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+19,r6,t17,move,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+20,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+20,r1,t24,move,31,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+20,r2,t29,move,-1,35,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+20,r3,t23,move,26,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+20,r4,t13,move,-1,38,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+20,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+20,r6,t17,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+21,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+21,r1,t24,move,32,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+21,r2,t29,move,-1,37,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+21,r3,t23,move,27,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+21,r4,t13,move,-1,40,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+21,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+21,r6,t17,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+22,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+22,r1,t24,move,34,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+22,r2,t29,move,-1,39,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+22,r3,t23,move,28,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+22,r4,t13,move,-1,42,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+22,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+22,r6,t17,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r1,t24,move,36,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+23,r2,t29,move,-1,41,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r3,t23,move,29,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r4,t13,move,-1,44,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+23,r6,t18,task_assigned,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+23,r6,t17,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 23 out_of_grid
+24,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+24,r1,t24,move,38,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+24,r2,t29,move,-1,43,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+24,r3,t23,move,31,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+24,r4,t13,move,-1,46,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+24,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+24,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+25,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+25,r1,t24,move,40,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+25,r2,t29,move,-1,45,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+25,r3,t23,move,32,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+25,r4,t13,move,-1,48,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+25,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+25,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+26,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+26,r1,t24,move,42,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+26,r2,t29,move,-1,47,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+26,r3,t23,move,34,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+26,r4,t13,move,-1,50,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+26,r5,t26,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+26,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+27,r0,t11,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+27,r1,t24,move,44,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+27,r2,t29,move,-1,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+27,r3,t12,move,36,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+27,r3,t12,task_assigned,36,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+27,r3,t23,task_complete,36,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 27 out_of_grid
+27,r4,t13,move,-1,52,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+27,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+27,r5,t21,task_assigned,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+27,r5,t26,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 27 out_of_grid
+27,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+28,r0,t0,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+28,r0,t0,task_assigned,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+28,r0,t11,task_complete,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 28 out_of_grid
+28,r1,t24,move,46,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+28,r2,t29,move,-1,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+28,r3,t12,move,37,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+28,r4,t13,move,-1,54,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+28,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+28,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+29,r0,t0,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+29,r1,t24,move,48,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+29,r2,t29,move,-1,53,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+29,r3,t12,move,39,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+29,r4,t13,move,-1,56,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+29,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+29,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+30,r0,t0,move,3,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+30,r1,t24,move,50,4,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+30,r2,t29,move,-1,55,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+30,r3,t12,move,41,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+30,r4,t13,move,-1,58,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+30,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+30,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+31,r0,t0,move,5,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+31,r1,t24,move,51,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+31,r2,t29,move,-1,57,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+31,r3,t12,move,43,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+31,r4,t13,move,-1,60,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+31,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+31,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+32,r0,t0,move,7,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+32,r1,t24,move,53,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+32,r2,t29,move,-1,59,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+32,r3,t25,move,45,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+32,r3,t25,task_assigned,45,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+32,r3,t12,task_complete,45,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 32 out_of_grid
+32,r4,t13,move,-1,62,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+32,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+32,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+33,r0,t0,move,9,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+33,r1,t15,move,55,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+33,r1,t15,task_assigned,55,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+33,r1,t24,task_complete,55,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 33
+33,r2,t29,move,-1,61,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+33,r3,t25,move,46,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+33,r4,t13,move,-1,64,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+33,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+33,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+34,r0,t0,move,11,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+34,r1,t15,move,56,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+34,r2,t29,move,-1,62,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+34,r3,t25,move,48,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+34,r4,t13,move,-1,66,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+34,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+34,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+35,r0,t0,move,13,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+35,r1,t15,move,56,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+35,r2,t29,move,-1,64,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+35,r3,t25,move,50,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+35,r4,t13,move,-1,68,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+35,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+35,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+36,r0,t0,move,15,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+36,r1,t15,move,56,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+36,r2,t29,move,-1,66,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+36,r3,t25,move,52,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+36,r4,t13,move,-1,70,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+36,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+36,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+37,r0,t0,move,17,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+37,r1,t15,move,57,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+37,r2,t8,move,-1,68,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+37,r2,t8,task_assigned,-1,68,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+37,r2,t29,task_complete,-1,68,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 37 out_of_grid
+37,r3,t25,move,54,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+37,r4,t28,move,-1,71,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+37,r4,t28,task_assigned,-1,71,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+37,r4,t13,task_complete,-1,72,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 37 out_of_grid
+37,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+37,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+38,r0,t0,move,19,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+38,r1,t15,move,58,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+38,r3,t25,move,56,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+38,r4,t28,move,-1,72,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+38,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+38,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+39,r0,t0,move,21,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+39,r1,t15,move,59,10,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+39,r2,t8,move,-1,67,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+39,r3,t25,move,58,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+39,r4,t28,move,-1,72,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+39,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+39,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+40,r0,t0,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+40,r1,t4,move,59,12,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+40,r1,t4,task_assigned,59,12,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+40,r1,t15,task_complete,60,13,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 40
+40,r2,t8,move,-1,65,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+40,r3,t25,move,60,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+40,r4,t28,move,-1,72,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+40,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+40,r6,t18,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r0,t0,move,21,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r1,t4,move,60,14,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+41,r2,t8,move,-1,63,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r3,t25,move,62,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r4,t28,move,-1,72,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r6,t6,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+41,r6,t6,task_assigned,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+41,r6,t18,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 41 out_of_grid
+42,r0,t0,move,20,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+42,r1,t4,move,60,16,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+42,r2,t8,move,-1,61,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+42,r3,t25,move,63,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+42,r4,t28,move,-1,71,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+42,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+42,r6,t6,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+43,r0,t0,move,18,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+43,r1,t4,move,60,18,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+43,r2,t8,move,-1,59,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+43,r3,t25,move,65,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+43,r4,t28,move,0,70,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+43,r5,t21,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+43,r6,t6,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+44,r0,t1,move,16,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+44,r0,t1,task_assigned,16,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+44,r0,t0,task_complete,15,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 44 out_of_grid
+44,r1,t4,move,60,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+44,r2,t8,move,-1,57,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+44,r3,t25,move,67,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+44,r4,t28,move,2,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+44,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+44,r5,t7,task_assigned,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+44,r5,t21,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 44 out_of_grid
+44,r6,t6,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+45,r1,t4,move,60,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+45,r2,t8,move,-1,55,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+45,r3,t2,move,68,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+45,r3,t2,task_assigned,68,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+45,r3,t25,task_complete,68,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 45 out_of_grid
+45,r4,t28,move,4,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+45,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+45,r6,t6,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+46,r0,t1,move,18,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+46,r1,t4,move,60,24,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+46,r2,t8,move,-1,53,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+46,r3,t2,move,68,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+46,r4,t28,move,6,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+46,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+46,r6,t6,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+47,r0,t1,move,19,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+47,r1,t4,move,59,26,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+47,r2,t19,move,-1,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+47,r2,t19,task_assigned,-1,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+47,r2,t8,task_complete,0,50,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 47
+47,r3,t2,move,66,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+47,r4,t28,move,8,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+47,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+47,r6,t27,move,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+47,r6,t27,task_assigned,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+47,r6,t6,task_complete,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 47 out_of_grid
+48,r0,t1,move,21,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+48,r1,t4,move,59,28,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+48,r2,t19,move,1,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+48,r3,t2,move,65,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+48,r4,t28,move,10,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+48,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+48,r6,t27,move,-1,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+49,r0,t1,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+49,r1,t4,move,59,29,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+49,r2,t19,move,3,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+49,r3,t2,move,64,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+49,r4,t28,move,12,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+49,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+49,r6,t27,move,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+50,r0,t1,move,21,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+50,r1,t4,move,59,31,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+50,r2,t19,move,5,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+50,r3,t2,move,62,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+50,r4,t28,move,14,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+50,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+50,r6,t27,move,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+51,r0,t1,move,19,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+51,r1,t4,move,59,33,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+51,r2,t19,move,7,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+51,r3,t2,move,61,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+51,r4,t28,move,16,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+51,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+51,r6,t27,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+52,r0,t1,move,17,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+52,r1,t4,move,59,35,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+52,r2,t19,move,9,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+52,r3,t2,move,59,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+52,r4,t28,move,18,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+52,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+52,r6,t27,move,-1,9,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+53,r0,t1,move,15,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+53,r1,t4,move,59,37,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+53,r2,t19,move,11,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+53,r3,t2,move,58,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+53,r4,t28,move,20,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+53,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+53,r6,t27,move,-1,11,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+54,r0,t1,move,13,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+54,r1,t4,move,59,39,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+54,r2,t19,move,13,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+54,r3,t2,move,56,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+54,r4,t28,move,22,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+54,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+54,r6,t27,move,-1,13,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+55,r0,t1,move,11,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+55,r1,t4,move,59,41,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+55,r2,t19,move,15,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+55,r3,t2,move,55,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+55,r4,t28,move,24,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+55,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+55,r6,t27,move,-1,15,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+56,r0,t1,move,9,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+56,r1,t4,move,59,43,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+56,r2,t19,move,17,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+56,r3,t2,move,54,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+56,r4,t28,move,26,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+56,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+56,r6,t27,move,-1,17,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+57,r0,t1,move,7,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+57,r1,t4,move,59,45,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+57,r2,t19,move,19,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+57,r3,t2,move,52,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+57,r4,t28,move,28,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+57,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+57,r6,t16,move,-1,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+57,r6,t16,task_assigned,-1,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+57,r6,t27,task_complete,-1,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 57 out_of_grid
+58,r0,t1,move,5,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+58,r1,t4,move,59,47,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+58,r2,t19,move,21,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+58,r3,t2,move,51,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+58,r4,t28,move,30,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+58,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+58,r6,t16,move,-1,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+59,r0,t1,move,3,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+59,r1,t4,move,59,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+59,r2,t19,move,23,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+59,r3,t2,move,49,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+59,r4,t28,move,32,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+59,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+59,r6,t16,move,-1,21,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+60,r0,t1,move,1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+60,r1,t4,move,59,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+60,r2,t19,move,25,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+60,r3,t2,move,47,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+60,r4,t20,move,33,70,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+60,r4,t20,task_assigned,33,70,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+60,r4,t28,task_complete,33,70,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 60
+60,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+60,r6,t16,move,-1,23,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+61,r0,t1,move,0,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+61,r1,t4,move,60,53,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+61,r2,t19,move,27,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+61,r3,t2,move,45,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+61,r4,t20,move,34,69,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+61,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+61,r6,t16,move,-1,25,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+62,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+62,r1,t31,move,60,55,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+62,r1,t31,task_assigned,60,55,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning
+62,r1,t4,task_complete,60,55,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 62
+62,r2,t19,move,29,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+62,r3,t2,move,43,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+62,r4,t20,move,33,67,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+62,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+62,r6,t16,move,-1,27,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+63,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+63,r2,t19,move,31,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+63,r3,t2,move,41,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+63,r4,t20,move,32,65,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+63,r5,t7,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+63,r6,t16,move,-1,29,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+64,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+64,r1,t31,move,59,54,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+64,r2,t19,move,33,50,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+64,r3,t2,move,40,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+64,r4,t20,move,31,64,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+64,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+64,r5,t5,task_assigned,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,qlearning out_of_grid
+64,r5,t7,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 64 out_of_grid
+64,r6,t16,move,-1,31,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+65,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+65,r1,t31,move,57,52,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+65,r2,t19,move,34,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+65,r3,t2,move,38,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+65,r4,t20,move,29,62,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+65,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+65,r6,t16,move,-1,32,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+66,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+66,r1,t31,move,56,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+66,r2,t19,move,36,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+66,r3,t2,move,36,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+66,r4,t20,move,28,61,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+66,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+66,r6,t16,move,-1,34,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+67,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+67,r1,t31,move,54,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+67,r2,t19,move,38,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+67,r3,t2,move,34,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+67,r4,t20,move,27,60,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+67,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+67,r6,t16,move,-1,36,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+68,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+68,r1,t31,move,52,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+68,r2,t19,move,40,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+68,r3,t2,move,32,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+68,r4,t20,move,26,58,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+68,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+68,r6,t16,move,-1,38,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+69,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+69,r1,t31,move,51,48,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+69,r2,t19,move,42,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+69,r3,t2,move,31,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+69,r4,t20,move,26,56,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+69,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+69,r6,t16,move,-1,40,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+70,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+70,r1,t31,move,49,47,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+70,r2,t19,move,44,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+70,r3,t2,move,29,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+70,r4,t20,move,26,54,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+70,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+70,r6,t16,move,-1,42,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+71,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+71,r1,t31,move,48,45,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+71,r2,t19,move,46,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+71,r3,t2,move,27,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+71,r4,t20,move,26,52,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+71,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+71,r6,t16,move,-1,43,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+72,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+72,r1,t31,move,46,44,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+72,r2,t19,move,48,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+72,r3,t2,move,25,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+72,r4,t20,move,26,50,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+72,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+72,r6,t16,move,-1,45,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+73,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+73,r1,t31,move,45,43,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+73,r2,t19,move,50,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+73,r3,t2,move,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+73,r4,t20,move,25,48,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+73,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+73,r6,t16,move,-1,46,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+74,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+74,r1,t31,move,43,41,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+74,r2,t19,move,52,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+74,r3,t2,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+74,r4,t20,move,24,46,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+74,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+74,r6,t16,move,-1,48,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+75,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+75,r1,t31,move,42,40,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+75,r2,t19,move,54,50,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+75,r3,t2,move,20,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+75,r4,t20,move,24,44,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+75,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+75,r6,t16,move,-1,49,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+76,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+76,r1,t31,move,40,38,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+76,r2,,idle,56,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task
+76,r2,t19,task_complete,57,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 76
+76,r3,t2,move,19,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+76,r4,t20,move,24,42,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+76,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+76,r6,t16,move,-1,51,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+77,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+77,r1,t31,move,39,37,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+77,r3,t2,move,17,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+77,r4,t20,move,24,40,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+77,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+77,r6,t16,move,-1,53,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+78,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+78,r1,t31,move,38,36,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+78,r3,t2,move,15,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+78,r4,t20,move,24,38,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+78,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+78,r6,t16,move,-1,54,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+79,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+79,r1,t31,move,36,34,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+79,r3,t2,move,13,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+79,r4,t20,move,24,36,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+79,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+79,r6,,idle,-1,56,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task out_of_grid
+79,r6,t16,task_complete,-1,56,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 79 out_of_grid
+80,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+80,r1,t31,move,35,33,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+80,r3,t2,move,12,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+80,r4,t20,move,24,34,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+80,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+81,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+81,r1,t31,move,33,31,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+81,r3,t2,move,11,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+81,r4,t20,move,24,32,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+81,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+82,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+82,r1,t31,move,32,30,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+82,r3,,idle,11,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task out_of_grid
+82,r3,t2,task_complete,11,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 82 out_of_grid
+82,r4,t20,move,23,30,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+82,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+83,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+83,r1,t31,move,30,29,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+83,r4,t20,move,23,28,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+83,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+84,r0,t1,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+84,r1,t31,move,29,28,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+84,r4,t20,move,22,27,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+84,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+85,r0,,idle,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task out_of_grid
+85,r0,t1,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 85 out_of_grid
+85,r1,t31,move,27,28,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+85,r4,t20,move,22,25,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+85,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+86,r1,t31,move,25,28,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+86,r4,t20,move,22,23,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+86,r5,t5,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+87,r1,t31,move,23,27,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+87,r4,t20,move,22,21,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+87,r5,,idle,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task out_of_grid
+87,r5,t5,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 87 out_of_grid
+88,r1,t31,move,21,26,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+88,r4,t20,move,22,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+89,r1,t31,move,20,25,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+89,r4,t20,move,22,17,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+90,r1,t31,move,18,23,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+90,r4,t20,move,22,15,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+91,r1,t31,move,16,23,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+91,r4,t20,move,22,13,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+92,r1,t31,move,14,23,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+92,r4,t20,move,22,11,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+93,r1,t31,move,12,22,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+93,r4,t20,move,22,9,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+94,r1,t31,move,11,21,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+94,r4,t20,move,22,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+95,r1,t31,move,9,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+95,r4,t20,move,22,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+96,r1,t31,move,7,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+96,r4,t20,move,22,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+97,r1,t31,move,5,20,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+97,r4,t20,move,22,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+98,r1,t31,move,3,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+98,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+99,r1,t31,move,1,19,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+99,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+100,r1,t31,move,0,17,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+100,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+101,r1,t31,move,-1,16,qlearning_seed72_t2,72,qlearning,astar_aipath,7,
+101,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+102,r1,t31,move,-1,14,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+102,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+103,r1,t31,move,-1,13,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+103,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+104,r1,t31,move,-1,11,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+104,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+105,r1,t31,move,-1,10,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+105,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+106,r1,t31,move,-1,9,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+106,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+107,r1,t31,move,-1,9,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+107,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+108,r1,t31,move,-1,8,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+108,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+109,r1,t31,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+109,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+110,r1,t31,move,-1,7,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+110,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+111,r1,t31,move,-1,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+111,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+112,r1,t31,move,-1,6,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+112,r4,t20,move,22,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+113,r1,t31,move,-1,5,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+113,r4,t20,move,23,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+114,r1,t31,move,-1,3,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+114,r4,t20,move,24,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+115,r1,t31,move,-1,2,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+115,r4,t20,move,25,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+116,r1,t31,move,-1,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+116,r4,t20,move,26,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+117,r1,t31,move,-1,1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+117,r4,t20,move,27,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+118,r1,t31,move,-1,0,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+118,r4,t20,move,27,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+119,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+119,r4,t20,move,28,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+120,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+120,r4,t20,move,29,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+121,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+121,r4,,idle,30,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task out_of_grid
+121,r4,t20,task_complete,30,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 121 out_of_grid
+122,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+123,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+124,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+125,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+126,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+127,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+128,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+129,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+130,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+131,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+132,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+133,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+134,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+135,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+136,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+137,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+138,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+139,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+140,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+141,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+142,r1,t31,move,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,out_of_grid
+143,r1,,idle,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,no task out_of_grid
+143,r1,t31,task_complete,-1,-1,qlearning_seed72_t2,72,qlearning,astar_aipath,7,latency 143 out_of_grid

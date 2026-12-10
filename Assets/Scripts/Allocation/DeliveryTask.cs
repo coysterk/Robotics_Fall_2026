@@ -9,11 +9,12 @@ public class DeliveryTask : MonoBehaviour
     [HideInInspector] public int arriveTick;
     [HideInInspector] public bool assigned;
     [HideInInspector] public bool completed;
+    [HideInInspector] public bool failed;
     public int priority = 3;
 
     void OnDrawGizmos()
     {
-        Gizmos.color = completed ? Color.gray : (assigned ? Color.cyan : Color.yellow);
+        Gizmos.color = failed ? Color.red : (completed ? Color.gray : (assigned ? Color.cyan : Color.yellow));
         Gizmos.DrawWireSphere(transform.position, 0.6f);
     }
 }

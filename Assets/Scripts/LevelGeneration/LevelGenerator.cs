@@ -203,6 +203,10 @@ public class LevelGenerator : MonoBehaviour
 
             if (!IsFarEnoughFromOtherTasks(candidate)) continue;
 
+            // Edited by coy: reject candidate points that overlap a wall collider so a task
+            // marker can never end up inside/behind a wall and become permanently unreachable.
+            if (IsInsideWall(candidate)) continue;
+
             GameObject marker = taskMarkerPrefab != null
                 ? Object.Instantiate(taskMarkerPrefab, candidate, Quaternion.identity)
                 : new GameObject("task");
@@ -229,6 +233,19 @@ public class LevelGenerator : MonoBehaviour
             if (Vector3.Distance(placedTaskPositions[i], candidate) < minTaskSpacing) return false;
         }
         return true;
+    }
+
+    // Edited by coy: overlap check against wall colliders. Uses a small clearance radius so
+    // markers aren't placed flush against a wall either, which can still clip pathfinding.
+    bool IsInsideWall(Vector3 candidate)
+    {
+        float clearance = Mathf.Max(wallThickness, 1f);
+        Collider[] hits = Physics.OverlapSphere(candidate, clearance);
+        for (int i = 0; i < hits.Length; i++)
+        {
+            if (hits[i].transform.IsChildOf(levelRoot) && hits[i].name == "Wall") return true;
+        }
+        return false;
     }
 
     void BuildDynamicObstacles()
@@ -271,16 +288,18 @@ public class LevelGenerator : MonoBehaviour
             // Edited by coy: attach the existing back-and-forth mover with randomized direction/speed/distance.
             MoveBackAndForth8Directions mover = obstacle.GetComponent<MoveBackAndForth8Directions>();
             if (mover == null) mover = obstacle.AddComponent<MoveBackAndForth8Directions>();
-
-            mover.moveDirection = RandomDirection();
-            mover.distance = Random.Range(obstacleDistanceRange.x, obstacleDistanceRange.y);
-            mover.speed = Random.Range(obstacleSpeedRange.x, obstacleSpeedRange.y);
+            if (mover != null)
+            {
+                mover.moveDirection = RandomDirection();
+                mover.distance = Random.Range(obstacleDistanceRange.x, obstacleDistanceRange.y);
+                mover.speed = Random.Range(obstacleSpeedRange.x, obstacleSpeedRange.y);
+            }
         }
-    }
 
-    MoveBackAndForth8Directions.Direction8 RandomDirection()
-    {
-        var values = System.Enum.GetValues(typeof(MoveBackAndForth8Directions.Direction8));
-        return (MoveBackAndForth8Directions.Direction8)values.GetValue(Random.Range(0, values.Length));
+        MoveBackAndForth8Directions.Direction8 RandomDirection()
+        {
+            var values = System.Enum.GetValues(typeof(MoveBackAndForth8Directions.Direction8));
+            return (MoveBackAndForth8Directions.Direction8)values.GetValue(Random.Range(0, values.Length));
+        }
     }
 }

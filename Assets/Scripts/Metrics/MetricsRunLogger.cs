@@ -29,6 +29,13 @@ public class MetricsRunLogger : MonoBehaviour
 
     public void Log(int tick, string robotId, string taskId, string eventType, int cellX, int cellY, string detail)
     {
+        // Contract: cell_x / cell_y are >= -1 (-1 = no cell). Out-of-grid values are clamped
+        // and flagged in detail so the data problem stays visible instead of failing validation.
+        bool outOfGrid = cellX < -1 || cellY < -1;
+        if (cellX < -1) cellX = -1;
+        if (cellY < -1) cellY = -1;
+        if (outOfGrid) detail = string.IsNullOrEmpty(detail) ? "out_of_grid" : detail + " out_of_grid";
+
         var row = new Dictionary<string, string>();
         row["tick"] = tick.ToString();
         row["robot_id"] = robotId ?? "";

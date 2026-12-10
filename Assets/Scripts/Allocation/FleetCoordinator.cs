@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -33,6 +34,8 @@ public class FleetCoordinator : MonoBehaviour
     public int generatedTaskCount = 6;
     public float arrivalRadius = 1.5f;
     public float conflictRadius = 1.25f;
+    [Tooltip("Ticks a robot may hold one task before it is given up as stuck.")]
+    public int taskTimeoutTicks = 160;
 
     [Header("Q-learning")]
     [Tooltip("Load the saved table and stop exploring. Use this for the E4 comparison pass.")]
@@ -67,11 +70,17 @@ public class FleetCoordinator : MonoBehaviour
         public int cellX = int.MinValue;
         public int cellY = int.MinValue;
         public float workload;
+        public int tasksCompleted;
+        public int tasksFailed;
+        public int busyTicks;
     }
 
-    void Start()
+    IEnumerator Start()
     {
         Random.InitState(seed);
+        // Let LevelGenerator.Start() build the level and rescan the A* graph first.
+        yield return null;
+        yield return null;
         Boot();
     }
 
@@ -94,6 +103,8 @@ public class FleetCoordinator : MonoBehaviour
 
     void Boot()
     {
+        ComputeGridOrigin();
+
         AIPath[] paths = Object.FindObjectsByType<AIPath>(FindObjectsSortMode.None);
         if (paths.Length == 0)
         {
@@ -175,15 +186,15 @@ public class FleetCoordinator : MonoBehaviour
     void Step()
     {
         tick++;
+        CompleteArrivals();
         AssignFreeRobots();
         TrackMotion();
         TrackConflicts();
-        CompleteArrivals();
 
         bool allDone = tasks.Count > 0;
         for (int i = 0; i < tasks.Count; i++)
         {
-            if (!tasks[i].completed) allDone = false;
+            if (!tasks[i].completed && !tasks[i].failed) allDone = false;
         }
         if (allDone) Finish(partial: false);
     }
@@ -254,10 +265,29 @@ public class FleetCoordinator : MonoBehaviour
         {
             RobotRuntime robot = robots[i];
             if (robot.task == null || robot.assignTick == tick) continue;
-            if (robot.ai.pathPending || !robot.ai.reachedEndOfPath) continue;
-            float distance = AllocationMath.FlatDistance(robot.transform.position, robot.task.transform.position);
-            if (distance > Mathf.Max(arrivalRadius, 3f)) continue;
+            robot.busyTicks++;
 
+            float distance = AllocationMath.FlatDistance(robot.transform.position, robot.task.transform.position);
+            bool near = distance <= arrivalRadius;
+            bool arrived = near || (!robot.ai.pathPending && robot.ai.reachedEndOfPath && distance <= Mathf.Max(arrivalRadius, 3f));
+
+            if (!arrived)
+            {
+                if (tick - robot.assignTick > taskTimeoutTicks)
+                {
+                    robot.task.failed = true;
+                    robot.task.assigned = false;
+                    robot.tasksFailed++;
+                    logger.Log(tick, robot.id, robot.task.taskId, "task_failed", Cell(robot.transform.position.x), Cell(robot.transform.position.z), "timeout");
+                    robot.task = null;
+                    robot.hasLearning = false;
+                    robot.conflictsDuringTask = 0;
+                    robot.ai.isStopped = true;
+                }
+                continue;
+            }
+
+            robot.tasksCompleted++;
             DeliveryTask task = robot.task;
             task.completed = true;
             task.assigned = false;
@@ -293,7 +323,7 @@ public class FleetCoordinator : MonoBehaviour
         var waiting = new List<DeliveryTask>();
         for (int i = 0; i < tasks.Count; i++)
         {
-            if (!tasks[i].completed && !tasks[i].assigned) waiting.Add(tasks[i]);
+            if (!tasks[i].completed && !tasks[i].assigned && !tasks[i].failed) waiting.Add(tasks[i]);
         }
         if (waiting.Count == 0) return;
 
@@ -404,6 +434,36 @@ public class FleetCoordinator : MonoBehaviour
         Debug.Log("Run summary appended -> " + pathOut);
     }
 
+    void WriteRobotSummary()
+    {
+        string pathOut = System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath, "../MetricsLogs/robot_summary.csv"));
+        Directory.CreateDirectory(System.IO.Path.GetDirectoryName(pathOut));
+        bool writeHeader = !File.Exists(pathOut);
+        int totalTicks = Mathf.Max(1, tick);
+        using (var writer = new StreamWriter(pathOut, true, new UTF8Encoding(false)))
+        {
+            if (writeHeader)
+            {
+                writer.WriteLine("run_id,robot_id,tasks_completed,tasks_failed,path_length,idle_ticks,busy_fraction,workload");
+            }
+            for (int i = 0; i < robots.Count; i++)
+            {
+                RobotRuntime r = robots[i];
+                writer.WriteLine(string.Join(",", new string[]
+                {
+                    logger.runId,
+                    r.id,
+                    r.tasksCompleted.ToString(CultureInfo.InvariantCulture),
+                    r.tasksFailed.ToString(CultureInfo.InvariantCulture),
+                    r.pathLength.ToString("0.###", CultureInfo.InvariantCulture),
+                    r.idleTicks.ToString(CultureInfo.InvariantCulture),
+                    (r.busyTicks / (float)totalTicks).ToString("0.###", CultureInfo.InvariantCulture),
+                    r.workload.ToString("0.###", CultureInfo.InvariantCulture)
+                }));
+            }
+        }
+    }
+
     int latencyAccumulator;
     int lastCompleteTick;
 
@@ -430,6 +490,7 @@ public class FleetCoordinator : MonoBehaviour
         if (existing.Length > 0)
         {
             tasks.AddRange(existing);
+            FlagUnreachableTasks(robotPosition);
             return;
         }
 
@@ -468,7 +529,7 @@ public class FleetCoordinator : MonoBehaviour
         var waiting = new List<TaskSnapshot>();
         for (int i = 0; i < tasks.Count; i++)
         {
-            if (tasks[i].completed || tasks[i].assigned) continue;
+            if (tasks[i].completed || tasks[i].assigned || tasks[i].failed) continue;
             waiting.Add(new TaskSnapshot
             {
                 id = tasks[i].taskId,
@@ -490,6 +551,36 @@ public class FleetCoordinator : MonoBehaviour
         };
     }
 
+    // Grid origin = south-west corner of the generated floor, so cells are 0-based.
+    float originX;
+    float originZ;
+    int maxCellX = int.MaxValue;
+    int maxCellY = int.MaxValue;
+
+    void ComputeGridOrigin()
+    {
+        LevelGenerator generator = Object.FindFirstObjectByType<LevelGenerator>();
+        if (generator == null) return;
+
+        originX = generator.center.x - generator.width * 0.5f;
+        originZ = generator.center.z - generator.depth * 0.5f;
+        float size = cellSize <= 0f ? 1f : cellSize;
+        maxCellX = Mathf.Max(0, Mathf.CeilToInt(generator.width / size) - 1);
+        maxCellY = Mathf.Max(0, Mathf.CeilToInt(generator.depth / size) - 1);
+        Debug.Log("Grid origin (" + originX + ", " + originZ + ") cellSize " + cellSize + " maxCell (" + maxCellX + ", " + maxCellY + ")");
+    }
+
+    int CellX(float worldX)
+    {
+        float size = cellSize <= 0f ? 1f : cellSize;
+        return Mathf.Clamp(Mathf.FloorToInt((worldX - originX) / size), 0, maxCellX);
+    }
+
+    int CellY(float worldZ)
+    {
+        float size = cellSize <= 0f ? 1f : cellSize;
+        return Mathf.Clamp(Mathf.FloorToInt((worldZ - originZ) / size), 0, maxCellY);
+    }
     int Cell(float world)
     {
         float size = cellSize <= 0f ? 1f : cellSize;
@@ -524,5 +615,21 @@ public class FleetCoordinator : MonoBehaviour
             }
         }
         return prefix + trial.ToString(CultureInfo.InvariantCulture);
+    }
+
+    void FlagUnreachableTasks(Vector3 robotPosition)
+    {
+        if (AstarPath.active == null) return;
+
+        GraphNode start = AstarPath.active.GetNearest(robotPosition, NearestNodeConstraint.Walkable).node;
+        for (int i = 0; i < tasks.Count; i++)
+        {
+            GraphNode end = AstarPath.active.GetNearest(tasks[i].transform.position, NearestNodeConstraint.Walkable).node;
+            if (start == null || end == null || !PathUtilities.IsPathPossible(start, end))
+            {
+                tasks[i].failed = true;
+                Debug.LogWarning("FleetCoordinator: " + tasks[i].name + " is unreachable and was skipped.");
+            }
+        }
     }
 }
