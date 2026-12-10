@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 91b009bbf167fba41baaeb9df0b4709d
+timeCreated: 1580693765
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43458055184173362
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Bld_City_Wall_Tower_01_Convex
+    1.asset
+  uploadId: 1000482

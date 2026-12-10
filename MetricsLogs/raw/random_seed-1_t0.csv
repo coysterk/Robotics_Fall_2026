@@ -1,0 +1,17 @@
+tick,robot_id,task_id,event_type,cell_x,cell_y,run_id,seed,allocator,planner,fleet_size,detail
+0,,t0,task_arrived,55,0,random_seed-1_t0,-1,random,astar_aipath,5,pickup
+0,,t1,task_arrived,-62,0,random_seed-1_t0,-1,random,astar_aipath,5,pickup
+0,,t2,task_arrived,57,51,random_seed-1_t0,-1,random,astar_aipath,5,pickup
+0,,t3,task_arrived,0,-49,random_seed-1_t0,-1,random,astar_aipath,5,pickup
+0,,t4,task_arrived,0,50,random_seed-1_t0,-1,random,astar_aipath,5,pickup
+0,,t5,task_arrived,-52,-51,random_seed-1_t0,-1,random,astar_aipath,5,pickup
+1,r0,t1,task_assigned,-4,3,random_seed-1_t0,-1,random,astar_aipath,5,random
+1,r1,t0,task_assigned,-2,3,random_seed-1_t0,-1,random,astar_aipath,5,random
+1,r2,t3,task_assigned,1,3,random_seed-1_t0,-1,random,astar_aipath,5,random
+1,r3,t5,task_assigned,-2,5,random_seed-1_t0,-1,random,astar_aipath,5,random
+1,r4,t4,task_assigned,1,5,random_seed-1_t0,-1,random,astar_aipath,5,random
+1,r0,t1,move,-4,3,random_seed-1_t0,-1,random,astar_aipath,5,
+1,r1,t0,move,-2,3,random_seed-1_t0,-1,random,astar_aipath,5,
+1,r2,t3,move,1,3,random_seed-1_t0,-1,random,astar_aipath,5,
+1,r3,t5,move,-2,5,random_seed-1_t0,-1,random,astar_aipath,5,
+1,r4,t4,move,1,5,random_seed-1_t0,-1,random,astar_aipath,5,

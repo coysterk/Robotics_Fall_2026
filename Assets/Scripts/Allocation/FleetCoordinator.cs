@@ -113,9 +113,15 @@ public class FleetCoordinator : MonoBehaviour
         }
 
         int clones = Mathf.Max(0, fleetSize - paths.Length);
+
+        // Edited by coy: spawn clones in a grid pattern (rows/columns) instead of a straight line.
+        int gridColumns = Mathf.CeilToInt(Mathf.Sqrt(clones));
         for (int i = 0; i < clones; i++)
         {
-            Vector3 offset = new Vector3(2.5f * (i + 1), 0f, 0f);
+            // Edited by coy: compute row/column from index so robots fan out in a grid from the prototype.
+            int column = gridColumns > 0 ? i % gridColumns : 0;
+            int row = gridColumns > 0 ? i / gridColumns : 0;
+            Vector3 offset = new Vector3(2.5f * (column + 1), 0f, 2.5f * row);
             GameObject clone = Object.Instantiate(prototype.gameObject, prototype.transform.position + offset, prototype.transform.rotation);
             clone.name = prototype.name + "_r" + (paths.Length + i);
         }

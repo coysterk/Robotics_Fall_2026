@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ccda992400d30224a879ddc96c8e825b
+timeCreated: 1580692440
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43246165290360388
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Prop_Antenna_Convex
+    1.asset
+  uploadId: 1000482

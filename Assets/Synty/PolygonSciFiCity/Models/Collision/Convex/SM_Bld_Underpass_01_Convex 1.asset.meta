@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: bca9bc7d3635b1a46a81349f1f042f22
+timeCreated: 1580695479
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43236974494428636
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Bld_Underpass_01_Convex
+    1.asset
+  uploadId: 1000482

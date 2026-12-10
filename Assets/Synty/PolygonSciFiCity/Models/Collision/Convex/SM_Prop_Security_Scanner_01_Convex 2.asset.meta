@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c5c823cfe3e425b47a04de0ca351eb0d
+timeCreated: 1580694109
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43322229436285840
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Prop_Security_Scanner_01_Convex
+    2.asset
+  uploadId: 1000482

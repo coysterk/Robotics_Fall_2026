@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 8dc825967621072478e3527d5e497134
+timeCreated: 1580693689
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43096705604942558
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Bld_LandingPad_01_Convex
+    1.asset
+  uploadId: 1000482

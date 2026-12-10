@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: da0da1961502cb14290a969ef39e49db
+timeCreated: 1580696196
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43905793437262240
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Bld_Section_Door_06_Convex
+    1.asset
+  uploadId: 1000482

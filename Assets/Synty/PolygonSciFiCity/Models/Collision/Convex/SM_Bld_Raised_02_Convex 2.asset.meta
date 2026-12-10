@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 433b1525988cbbf49a13f84519bd3aeb
+timeCreated: 1580695711
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 43059645071999186
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115950
+  packageName: POLYGON - Sci-Fi City Pack - Art by Synty
+  packageVersion: 1.3.4
+  assetPath: Assets/Synty/PolygonSciFiCity/Models/Collision/Convex/SM_Bld_Raised_02_Convex
+    2.asset
+  uploadId: 1000482
